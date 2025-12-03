@@ -1,0 +1,138 @@
+.carrousel__title {
+  background-color: var(--primary--color);
+  color: var(--secondary--color);
+  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  padding: 1em 0 0.5em 0;
+}
+
+.swiper-slide img {
+  width: 100%;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  display: none;
+}
+
+.swiper-pagination {
+  position: initial;
+  margin: 0.5em 0;
+}
+
+.card {
+  border-radius: 10px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  background-color: var(--primary--color);
+  padding: 1.2em;
+  margin: 1em;
+}
+
+.card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.8em;
+  margin-bottom: 0.6em;
+}
+
+.card__title {
+  color: var(--secondary--color);
+  font-weight: 700;
+  line-height: 19px;
+  margin-top: 0.6em;
+}
+
+.card__book__title {
+  color: var(--quartenary--color);
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0.6em 0;
+  line-height: 22px;
+}
+
+.card__text {
+  font-size: 14px;
+  line-height: 16px;
+}
+
+.card__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+}
+
+.buttons__item {
+  margin: 0 0.5em;
+}
+
+.button__icon {
+  width: 30px;
+}
+
+.button__about__us {
+  background-color: var(--secondary--color);
+  color: var(--primary--color);
+  padding: 1em 2.2em;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media screen and (min-width: 1024px) {
+  .carrousel__title {
+    font-size: 26px;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: block;
+    top: 60% !important;
+  }
+
+  .swiper-pagination {
+    margin: 2em 0 3em 0;
+  }
+
+  .swiper {
+    width: 70%;
+  }
+
+  .card {
+    width: 40%;
+    margin: 2em auto;
+  }
+}
+
+@media screen and (min-width: 1728px) {
+  .carrousel__container {
+    display: flex;
+    gap: 3em;
+    align-items: end;
+    margin: 5em 15vw;
+  }
+
+  .swiper-pagination {
+    margin: 1em;
+  }
+
+  .card {
+    width: 70%;
+    margin: 0;
+  }
+
+  .card__title {
+    font-size: 2rem;
+    line-height: 34px;
+  }
+
+  .card__text {
+    font-size: 16px;
+  }
+}
